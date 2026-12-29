@@ -7,6 +7,9 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updatePadding
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.whatsrecover.app.R
 import com.whatsrecover.app.data.MessageDbHelper
@@ -30,6 +33,14 @@ class ChatDetailActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityChatDetailBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        val baseBottomPad = binding.recyclerMessages.paddingBottom
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { _, windowInsets ->
+            val bars = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars())
+            binding.toolbar.updatePadding(top = bars.top)
+            binding.recyclerMessages.updatePadding(bottom = baseBottomPad + bars.bottom)
+            windowInsets
+        }
 
         packageNameArg = intent.getStringExtra(EXTRA_PACKAGE_NAME) ?: RecoveredMessage.PACKAGE_WHATSAPP
         chatTitleArg = intent.getStringExtra(EXTRA_CHAT_TITLE) ?: ""
