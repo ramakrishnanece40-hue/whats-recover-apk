@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WhatsRecover</string>
+    <string name="listener_service_label">WhatsRecover Message Listener</string>
+
+    <string name="nav_chats">Chats</string>
+    <string name="nav_deleted">Deleted</string>
+    <string name="nav_guide">Settings &amp; Guide</string>
+
+    <string name="status_active_title">Listener Active</string>
+    <string name="status_active_subtitle">Capturing incoming WhatsApp notifications offline on this device.</string>
+    <string name="status_inactive_title">Notification Access Required</string>
+    <string name="status_inactive_subtitle">Grant Notification Access so WhatsRecover can save messages before they are deleted.</string>
+    <string name="btn_enable_access">Enable Access</string>
+    <string name="btn_enable_alerts">Allow Alerts</string>
+
+    <string name="search_hint">Search sender, group, or message…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_wa">WhatsApp</string>
+    <string name="filter_wa_business">WA Business</string>
+
+    <string name="empty_chats_title">No messages captured yet</string>
+    <string name="empty_chats_subtitle">Once Notification Access is enabled, incoming WhatsApp messages will appear here automatically—even if the sender deletes them later.</string>
+    <string name="empty_deleted_title">No deleted messages caught yet</string>
+    <string name="empty_deleted_subtitle">When someone sends a message and deletes it, WhatsRecover flags it here so you can still read what they sent.</string>
+
+    <string name="badge_deleted_by_sender">DELETED BY SENDER</string>
+    <string name="badge_deleted_count">%d deleted</string>
+    <string name="msg_count_label">%d messages</string>
+
+    <string name="channel_deleted_alerts_name">Deleted Message Alerts</string>
+    <string name="channel_deleted_alerts_desc">Notifies you locally when a captured WhatsApp message is deleted by the sender.</string>
+    <string name="alert_deleted_title">Deleted message from %s</string>
+
+    <string name="action_clear_all">Clear All History</string>
+    <string name="action_delete_chat">Delete Chat</string>
+    <string name="confirm_clear_title">Clear all captured messages?</string>
+    <string name="confirm_clear_body">This permanently removes all saved chat history from this device.</string>
+    <string name="confirm_delete_chat_title">Delete chat history?</string>
+    <string name="confirm_delete_chat_body">Remove all captured messages for %s?</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="copied_toast">Message copied to clipboard</string>
+
+    <string name="guide_title">How WhatsRecover Works</string>
+    <string name="guide_restricted_title">Android 13/14/15 Sideload Tip</string>
+    <string name="guide_restricted_body">If the Notification Access toggle for WhatsRecover is greyed out ("Restricted setting"):\n\n1. Open Android Settings → Apps → WhatsRecover\n2. Tap the 3-dot menu (⋮) in the top-right corner\n3. Select "Allow restricted settings"\n4. Return and enable Notification Access.</string>
+    <string name="guide_limitations_title">Important Notes</string>
+    <string name="guide_limitations_body">• Only messages arriving AFTER you install and enable access can be saved.\n• Muted chats or chats currently open on screen do not trigger Android notifications.\n• 100% Private &amp; Offline: This app has NO Internet permission; all data stays on your phone.</string>
+    <string name="setting_alert_title">Alert when a message is deleted</string>
+    <string name="setting_alert_desc">Show a local notification immediately when someone deletes a captured message.</string>
+    <string name="setting_business_title">Monitor WhatsApp Business</string>
+    <string name="setting_business_desc">Also capture notifications from WhatsApp Business (com.whatsapp.w4b).</string>
+    <string name="btn_open_app_info">Open App Info (Restricted Settings)</string>
+    <string name="btn_run_demo">Run Demo Recovery Test</string>
+    <string name="demo_toast">Demo message added &amp; marked deleted! Check Chats or Deleted tab.</string>
+</resources>

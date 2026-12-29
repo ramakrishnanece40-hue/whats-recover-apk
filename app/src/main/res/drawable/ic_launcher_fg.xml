@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Chat bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 C36.3,24 22,37.4 22,54 C22,60.3 24.1,66.2 27.7,71.1 L24,84 L37.3,80.4 C42.1,82.7 47.9,84 54,84 C71.7,84 86,70.6 86,54 C86,37.4 71.7,24 54,24 Z" />
+    <!-- Recovery eye / shield inner glyph -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M54,39 C43.5,39 34.8,45.4 31,54 C34.8,62.6 43.5,69 54,69 C64.5,69 73.2,62.6 77,54 C73.2,45.4 64.5,39 54,39 Z" />
+    <path
+        android:fillColor="#075E54"
+        android:pathData="M54,46 A8,8 0 1,0 54,62 A8,8 0 1,0 54,46 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56.5,51 A2.5,2.5 0 1,0 56.5,56 A2.5,2.5 0 1,0 56.5,51 Z" />
+</vector>
